@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Informasi Perusahaan Otobus</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    
+
+    /* Background layer */
+    body {
+      background-image: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+    }
+
+    /* Overlay transparan */
+    .overlay {
+      background: rgba(255, 255, 255, 0.85); /* putih transparan */
+      min-height: 100vh;
+    }
+  </style>
+</head>
+<body class="text-gray-800">
+
+  <!-- Overlay (Layer Tengah) -->
+  <div class="overlay">
+
+    <!-- Header -->
+    <header class="bg-green-700 text-white p-6 text-center shadow">
+      <h1 class="text-3xl font-bold">Website Informasi Perusahaan Otobus</h1>
+      <p class="text-sm">Transportasi darat untuk mobilitas masyarakat</p>
+    </header>
+
+    <!-- Grid Layout: Sidebar1 - Main - Sidebar2 -->
+    <div class="grid grid-cols-12 gap-4 p-4">
+
+      <!-- Sidebar 1 (Menu) -->
+      <aside class="col-span-3 bg-pink-300 text-gray-900 p-6 rounded-lg shadow space-y-4">
+        <h2 class="text-xl font-bold">Menu</h2>
+        <nav class="flex flex-col space-y-2">
+          <a href="#beranda" class="hover:underline">🏠 Beranda</a>
+          <a href="#profil" class="hover:underline">👤 Profil Saya</a>
+          <a href="#pengertian" class="hover:underline">📖 Pengertian</a>
+          <a href="#informasi" class="hover:underline">ℹ Informasi</a>
+          <a href="#data" class="hover:underline">🚌 Data PO</a>
+          <a href="#galeri" class="hover:underline">🖼 Galeri</a>
+          <a href="#kontak" class="hover:underline">📞 Kontak</a>
+          <a href="#faq" class="hover:underline">❓ FAQ</a>
+          <a href="#website" class="hover:underline">🌐 Website</a>
+        </nav>
+      </aside>
+
+      <!-- Konten Utama -->
+      <main class="col-span-6 space-y-8">
+        <!-- Beranda -->
+        <section id="beranda" class="p-6 bg-white rounded-lg shadow text-center">
+          <h2 class="text-2xl font-bold text-green-700 mb-2">Selamat Datang</h2>
+          <p>
+            Website ini menyajikan informasi lengkap tentang Perusahaan Otobus (PO): pengertian, manfaat, sejarah, data perusahaan bus, serta profil pembuat.
+          </p>
+        </section>
+
+        <!-- Profil -->
+        <section id="profil" class="p-6 bg-white rounded-lg shadow">
+          <img src="izza.jpg" class="w-32 h-32 object-cover rounded-full mx-auto mb-4 shadow">
+          <h2 class="text-2xl font-bold text-green-700 mb-4 text-center">Profil Saya</h2>
+          <p><strong>Nama:</strong> Nur izza rosaneri</p>
+          <p><strong>Hobi:</strong> ikut semua organisasi</p>
+          <p><strong>Kelas:</strong> XI PPLG2</p>
+          <p><strong>No:</strong> 23</p>
+          <p><strong>Tujuan:</strong> Membuat website informatif tentang Perusahaan Otobus</p>
+        </section>
+
+        <!-- Pengertian -->
+        <section id="pengertian" class="p-6 bg-white rounded-lg shadow">
+          <h2 class="text-2xl font-bold text-green-700 mb-4">Pengertian Perusahaan Otobus</h2>
+          <p>
+            Perusahaan Otobus (PO) adalah perusahaan transportasi darat yang menggunakan bus sebagai moda utama.
+            PO berperan penting dalam mobilitas masyarakat, baik perjalanan dekat maupun jauh.
+          </p>
+          <p class="mt-2">
+            PO biasanya melayani perjalanan AKDP, AKAP, maupun pariwisata. Selain itu juga menyediakan layanan modern seperti sleeper bus.
+          </p>
+        </section>
+
+        <!-- Informasi -->
+        <section id="informasi" class="p-6 bg-white rounded-lg shadow">
+          <h2 class="text-2xl font-bold text-green-700 mb-4">Informasi Tambahan</h2>
+          <div class="grid md:grid-cols-2 gap-4">
+            <div class="p-4 border rounded">Fungsi: Transportasi massal</div>
+            <div class="p-4 border rounded">Jenis Trayek: AKAP, AKDP, Pariwisata</div>
+            <div class="p-4 border rounded">Regulasi: Wajib izin Kemenhub</div>
+            <div class="p-4 border rounded">Manfaat: Hemat, lancar, aman</div>
+          </div>
+        </section>
+
+        <!-- Kontak -->
+        <section id="kontak" class="p-6 bg-white rounded-lg shadow">
+          <h2 class="text-2xl font-bold text-green-700 mb-4">Kontak Kami</h2>
+          <p>Email: info@perusahaanotobus.com</p>
+          <p>Telepon: +62 812 3456 7890</p>
+          <p>Alamat: Jl. Raya Transportasi No. 45, Jakarta</p>
+        </section>
+
+        <!-- Website -->
+        <section id="website" class="p-6 bg-white rounded-lg shadow">
+          <h2 class="text-2xl font-bold text-green-700 mb-4">Website Resmi</h2>
+          <ul class="list-disc pl-6">
+            <li><a href="#" class="text-blue-600 hover:underline">PO Haryanto</a></li>
+            <li><a href="#" class="text-blue-600 hover:underline">PO Rosalia Indah</a></li>
+            <li><a href="#" class="text-blue-600 hover:underline">PO Sinar Jaya</a></li>
+          </ul>
+        </section>
+      </main>
+
+      <!-- Sidebar 2 -->
+      <aside class="col-span-3 bg-white p-6 rounded-lg shadow space-y-4">
+        <h2 class="text-xl font-bold text-green-700">Sidebar 2</h2>
+        <p>📰 Berita terbaru tentang transportasi darat.</p>
+        <p>✅ Tips aman perjalanan dengan bus.</p>
+        <p>🎫 Info promo tiket online.</p>
+      </aside>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-green-700 text-white text-center p-4 mt-6">
+      <p>&copy; 2025 Informasi Perusahaan Otobus | Dibuat oleh izza</p>
+    </footer>
+  </div>
+</body>
+</html>

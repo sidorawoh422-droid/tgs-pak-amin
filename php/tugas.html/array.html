@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <script>
+      var produk1 = "Modem";
+      var produk2 = "Hardisk";
+      var produk3 = "flash disk";
+
+      document. write('${prouk1}<br>');
+      document. write('${produk2}<br>');
+      document. write('${produk3}<br>');
+
+      var products = ["Flash disk", "SDD", "Monitor"];
+      //menampilkan semua isi array
+      document.write('${products}<br>');
+
+      //menampilkan array per index
+      document.write('${products[0]}<br>');
+      document.write('${products[1]}<br>');
+      document.write('${products[2]}<br>');
+
+      var myData = [12, 2.1, true, 'c', "petani kode"];
+      
+      var makanan = ["Nasi Goreng", "Mie ayam", "Mie Gelas"];
+      //mengambil data "Mie Gelas"
+      document.write('${makan[2]}<br>');
+
+      //membuat array
+      var elektronik = ["senter", "Radio", "Obeng"];
+      document.write("<h3>Daftar produk:</h3>");
+      document.write("<ol>");
+      // menggunakan perulangan untuk mencetak semua isi array
+      for(let i = 0; i < elektronik.length; i++){
+        document.write('<li>${ elektronik[i]}</li>');
+      }
+      document.write("</ol>");
+
+      var elekt = ["Senter", "Radio", "Antena", "Obeng"];
+
+
+      document.write("<h3>Daftar produk:</h3>");
+      document.write("<ol>");
+      // menggunakan perulangan untuk mencetak semua isi array
+      elekt.forEach((data) => {
+          document.write('<li>${data}</li>');
+      });
+      document.write("'<li>${data}</li>");
+    
+      var buah = ["Apel", "Jeruk", "Manggis",];
+      document.write('${buah}<br>');
+      // menambahkan isi array pada var buah
+      buah[3] = "semangka";
+      document.writel('${buah}<br>');
+
+      var products = ["senter", "radio", "antena",];
+      products.push("televisi");
+      document.write('${products}<br>');
+      products.push("Alarm", "gembok", "paku",);
+      document.write('${products}<br>');
+      delete products[2];;
+      document.write('${products}<br>');
+      products.pop();
+      document.write('${producst}<br');
+      products.shift();
+      document.write('${products}<br>');
+      products.splice(2,1);
+      document.write('${producst}<br>');
+      products.splice(2,1);
+      document.write('${products}<br>');
+      
+      var bahasa = ["javascipt", "kotlin", "java", "php", "python",];
+      document.write('${bahasa}<br>');
+      bahasa[1] = "c++";
+      document.write('${bahasa}<br>');
+  </script>
+</body>
+</html>

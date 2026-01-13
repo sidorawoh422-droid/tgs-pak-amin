@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PO Nusantara - Beranda</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* INTERNAL CSS khusus halaman ini */
+    .container {
+      display: grid;
+      grid-template-areas:
+        "header header header"
+        "sidebar1 article sidebar2"
+        "footer footer footer";
+      grid-template-columns: 1fr 2fr 1fr;
+      grid-template-rows: auto 1fr auto;
+      min-height: 100vh;
+    }
+    header { grid-area: header; text-align: center; }
+    aside.sidebar1 { grid-area: sidebar1; background: #e1f5fe; padding: 15px; }
+    aside.sidebar2 { grid-area: sidebar2; background: #b3e5fc; padding: 15px; }
+    article { grid-area: article; padding: 20px; background: #f1f8e9; }
+    footer { grid-area: footer; text-align: center; padding: 15px; background: #0277bd; color: white; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Perusahaan Otobus Nusantara</h1>
+      <nav>
+        <a href="index.html">Beranda</a> |
+        <a href="layanan.html">Layanan</a>
+      </nav>
+    </header>
+
+    <aside class="sidebar1">
+      <h3>Informasi</h3>
+      <ul>
+        <li>Sejarah Perusahaan</li>
+        <li>Jaringan Rute</li>
+        <li>Armada Modern</li>
+      </ul>
+    </aside>
+
+    <article>
+      <h2>Selamat Datang</h2>
+      <p>PO Nusantara adalah perusahaan otobus yang melayani perjalanan antarkota dengan aman, nyaman, dan terpercaya.</p>
+    </article>
+
+    <aside class="sidebar2">
+      <h3>Kontak</h3>
+      <p>📞 021-12345678</p>
+      <p>✉ info@ponusantara.com</p>
+    </aside>
+
+    <footer>
+      &copy; 2024 PO Nusantara | Semua Hak Dilindungi
+    </footer>
+  </div>
+</body>
+</html>

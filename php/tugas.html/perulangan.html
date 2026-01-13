@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        document.write("<p>Tutorial Javascript!</p>");
+        document.write("<p>Tutorial Javascript!</p>");
+        document.write("<p>Tutorial Javascipt!</p>");
+        document.write("<p>Tutorial Javascript!</p>");
+        document.write("<p>Tutorial Javascript!</p>");
+        document.write("<p>Tutorial Javascript!</p>");
+        document.write("<p>Tutorial Javascript!</p>");
+        document.write("<p>Tutorial Javascript!</p>"); 
+        document.write("<p>Tutorial Javascript!</p>");
+        document.write("<p>Tutorial Javascript!</p>");
+
+        for(let i = 0; i < 10; i++){
+            document.write("<p>perulangan ke-" + i + "</p>");
+        }
+
+        for(counter = 0; counter < 50; counter+=2){
+            document.write("<p>perulangan ke-"+"</p>");
+        }
+
+        for(counter = 10; counter > 0; counter--){
+            document.write("<p>perulangan ke "+counter+"</p>");
+        }
+   
+        var ulangi = confirm("Apakah anda mau mengulang?");
+        var counter = 0;
+
+        while(ulangi){
+            var jawab = confirm("Apakah anda mau mengulai?");
+            counter++;
+            if(jawab == false){
+                ulangi = false;
+            }
+        }
+       
+            document.write("perulangan sudah dilakukan sebanyak "+ counter +" kali");
+      
+        var ulangi = counfirm("Apakah anda mau mengulang?");
+        var counter = 0;
+
+        while(ulangi){
+            counter++;
+            ulangi + confirm("Apakah anda mau mengulang?");
+           
+        }
+        document.write("perulangan sudah dilakukan sebanyak "+ counter +"kai");
+
+        var languages = ["Javascript", "HTML", "CSS", "Typescript"];
+
+        for(i = 0; i < languages.length; i++){
+            document.write("<br/>" +i+". "+ languages[i] + "<br/>");
+        }
+
+        // kita punya array seperti berikut
+        var days = ["Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu", "Minggu"];
+
+        // kemudian kita tampilkan semua bulan
+        // dengan menggunakan method foreach
+        days.forEach(function(day){
+            document.write("<p>" + day + "</p>");
+        });
+
+        // kita punya array seperti berikut
+        var bulan = ["Januari", "Februari", "Maret", "April", "Mei", "Juni",];
+
+        // kemudian kita tampilkan semua bulan 
+        // dengan menggunakan method foreach
+        bulan.forEach((bulan2) => {
+            document.write("<p>" + bulan2 + "</p>");
+        });
+
+        for( let i = 0; i < 20; i++){
+            document.write("Ulangi kalimat ini!");
+        }
+
+        document.write("Ulangi kalimat ini! ".repeat(20))
+
+    for (let i =0; i < 10; i++){
+        for(let j = 0; j < 10; j++){
+            document.write("<p>perulangan ke " + i + "," + j + "</p>");
+        }
+    }
+
+  var ulanglah = confirm("klink ok!");
+  var counter = 0;
+
+  while(ulanglah) {
+    counter++;
+    var bintang = "*".repeat(counter) + "<br>";
+    document.write(counter + ":" + bintang);
+    ulanglah = confirm("klink ok untuk menambah bintang, klink cancel untuk berhenti");
+  }
+    

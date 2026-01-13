@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var hobi =prompt("Apa hobi kesukaan  kamu");
+        if(hobi == "tidur"){
+            document.write("<h2>Haloo selamat datang</h2>");
+        } else{
+            document.write("<p>pemilik web ini suka nya bakso</p>");
+        }
+        var makanan = prompt("Apa makanan kesukaan kamu:");
+        var grade ="";
+
+        if(makanan == 1) grade = "pentol"
+        else if(makanan == 2) grade = "seblak"
+        else if(makanan == 3) grade = "bakso"
+        else if(makanan == 4) grade = "mie ayam"
+        else if(makanan == 5) grade = "manusia"
+
+        document.write(`<p>Jadi kamu suka makanan ${grade}</p>`)
+    </script>
+</body>
+</html>
